@@ -30,6 +30,13 @@ Only needs to be set if not using Plex.tv credentials, may still need token depe
 |---|---|---|---|
 |ignore-certs|`bool`|False|Option to ignore SSL certifications, should be used only for testing|
 
+## Offsets
+Adjustable offsets to calibrate the autoskip feature
+|Key|Type|Default|Description|
+|---|---|---|---|
+|start|`int`|2000|Offset start time in milliseconds|
+|end|`int`|1000|Offset end time in milliseconds|
+
 ## Allowed
 [Where to find ratingKeys](https://github.com/mdhiggins/PlexAutoSkip/wiki/ratingKeys)
 
