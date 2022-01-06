@@ -31,6 +31,8 @@ Only needs to be set if not using Plex.tv credentials, may still need token depe
 |ignore-certs|`bool`|False|Option to ignore SSL certifications, should be used only for testing|
 
 ## Allowed
+[Where to find ratingKeys](https://github.com/mdhiggins/PlexAutoSkip/wiki/ratingKeys)
+
 Leave all options blank to allow all. Setting any of the allowed parameters will block all content not on the lists
 |Key|Type|Default|Description|
 |---|---|---|---|
@@ -39,8 +41,10 @@ Leave all options blank to allow all. Setting any of the allowed parameters will
 |shows|`csv`||List of grandparentRatingKeys (for shows) allowed to use the autoskip feature|
 
 ## Blocked
+[Where to find ratingKeys](https://github.com/mdhiggins/PlexAutoSkip/wiki/ratingKeys)
 |Key|Type|Default|Description|
 |---|---|---|---|
 |keys|`csv`||List of ratingKeys blocked from using the autoskip feature|
 |seasons|`csv`||List of parentRatingKeys (for seasons) blocked from using the autoskip feature|
 |shows|`csv`||List of grandparentRatingKeys (for shows) blocked from using the autoskip feature|
+
