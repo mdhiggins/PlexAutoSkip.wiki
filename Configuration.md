@@ -14,7 +14,7 @@ Copy and rename the sample to the root folder or a default config will be create
 |---|---|---|---|
 |username|`str`||Plex.tv username|
 |password|`str`||Plex.tv password (do not need to specify if including a token)|
-|token|`str`||Plex.tv token (do not need to specify if including a password)|
+|token|`str`||[Plex.tv token](https://support.plex.tv/articles/204059436-finding-an-authentication-token-x-plex-token/) (do not need to specify if including a password)|
 |servername|`str`||Plex server name|
 
 ## Server
