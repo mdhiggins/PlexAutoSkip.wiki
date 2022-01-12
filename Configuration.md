@@ -53,8 +53,8 @@ Set you main key as your ratingKey for the content, follow by an array containin
 
 |Key|Type|Default|Description|
 |---|---|---|---|
-|start|`int`||Start time of skip in seconds|
-|end|`int`||End time of skip in seconds (where it will seek to)|
+|start|`int`||Start time of skip in milliseconds|
+|end|`int`||End time of skip in milliseconds (where it will seek to)|
 
 ## allowed
 [Where to find ratingKeys](https://github.com/mdhiggins/PlexAutoSkip/wiki/ratingKeys)
