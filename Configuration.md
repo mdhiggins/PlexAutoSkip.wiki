@@ -2,7 +2,7 @@
 Below are the list of options available in config.ini
 
 ## Location
-`./config.ini`
+`./config/config.ini`
 
 ## Sample
 `./setup/config.ini.sample`
@@ -37,21 +37,40 @@ Adjustable offsets to calibrate the autoskip feature
 |start|`int`|2000|Offset start time in milliseconds|
 |end|`int`|1000|Offset end time in milliseconds|
 
-## Allowed
+# Configuration Options for custom.json
+Below are the list of options available in custom.json
+
+## Location
+`./config/custom.json`
+
+## Sample
+`./setup/custom.json.sample`
+
+## markers
+[Where to find ratingKeys](https://github.com/mdhiggins/PlexAutoSkip/wiki/ratingKeys)
+
+Set you main key as your ratingKey for the content, follow by an array containing dicts with the following 2 parameters
+
+|Key|Type|Default|Description|
+|---|---|---|---|
+|start|`int`||Start time of skip in seconds|
+|end|`int`||End time of skip in seconds (where it will seek to)|
+
+## allowed
 [Where to find ratingKeys](https://github.com/mdhiggins/PlexAutoSkip/wiki/ratingKeys)
 
 Leave all options blank to allow all. Setting any of the allowed parameters will block all content not on the lists
 |Key|Type|Default|Description|
 |---|---|---|---|
-|keys|`csv`||List of ratingKeys allowed to use the autoskip feature|
-|seasons|`csv`||List of parentRatingKeys (for seasons) allowed to use the autoskip feature|
-|shows|`csv`||List of grandparentRatingKeys (for shows) allowed to use the autoskip feature|
+|keys|`array`||List of ratingKeys allowed to use the autoskip feature|
+|seasons|`array`||List of parentRatingKeys (for seasons) allowed to use the autoskip feature|
+|shows|`array`||List of grandparentRatingKeys (for shows) allowed to use the autoskip feature|
 
-## Blocked
+## blocked
 [Where to find ratingKeys](https://github.com/mdhiggins/PlexAutoSkip/wiki/ratingKeys)
 |Key|Type|Default|Description|
 |---|---|---|---|
-|keys|`csv`||List of ratingKeys blocked from using the autoskip feature|
-|seasons|`csv`||List of parentRatingKeys (for seasons) blocked from using the autoskip feature|
-|shows|`csv`||List of grandparentRatingKeys (for shows) blocked from using the autoskip feature|
+|keys|`array`||List of ratingKeys blocked from using the autoskip feature|
+|seasons|`array`||List of parentRatingKeys (for seasons) blocked from using the autoskip feature|
+|shows|`array`||List of grandparentRatingKeys (for shows) blocked from using the autoskip feature|
 
