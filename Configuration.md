@@ -49,7 +49,7 @@ Below are the list of options available in custom.json
 ## markers
 [Where to find ratingKeys](https://github.com/mdhiggins/PlexAutoSkip/wiki/ratingKeys)
 
-Set you main key as your ratingKey for the content, follow by an array containing dicts with the following 2 parameters
+Set you main key as your ratingKey for the content (parentRatingKey or grandparentRatingKey can be used as well), followd by an array containing dicts with the following 2 parameters
 
 |Key|Type|Default|Description|
 |---|---|---|---|
