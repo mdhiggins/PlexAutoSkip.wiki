@@ -17,6 +17,8 @@ Copy and rename the sample to the root folder or a default config will be create
 |token|`str`||[Plex.tv token](https://support.plex.tv/articles/204059436-finding-an-authentication-token-x-plex-token/) (do not need to specify if including a password)|
 |servername|`str`||Plex server name|
 
+_If you're using 2FA for your Plex.tv account, leave the password blank and use a token for authentication_
+
 ## Server
 Only needs to be set if not using Plex.tv credentials, may still need token depending on your security configuration
 |Key|Type|Default|Description|
@@ -59,9 +61,10 @@ Set you main key as your ratingKey for the content (parentRatingKey or grandpare
 ## allowed
 [Where to find ratingKeys](https://github.com/mdhiggins/PlexAutoSkip/wiki/ratingKeys)
 
-Leave all options blank to allow all. Setting any of the allowed parameters will block all content not on the lists
+Leave all options blank to allow all. Setting any of the allowed parameters will block all content/users not on the lists
 |Key|Type|Default|Description|
 |---|---|---|---|
+|users|`array`||List of plex.tv usernames allowed to use the autoskip feature|
 |keys|`array`||List of ratingKeys allowed to use the autoskip feature|
 |seasons|`array`||List of parentRatingKeys (for seasons) allowed to use the autoskip feature|
 |shows|`array`||List of grandparentRatingKeys (for shows) allowed to use the autoskip feature|
@@ -70,6 +73,7 @@ Leave all options blank to allow all. Setting any of the allowed parameters will
 [Where to find ratingKeys](https://github.com/mdhiggins/PlexAutoSkip/wiki/ratingKeys)
 |Key|Type|Default|Description|
 |---|---|---|---|
+|users|`array`||List of plex.tv usernames blocked from using the autoskip feature|
 |keys|`array`||List of ratingKeys blocked from using the autoskip feature|
 |seasons|`array`||List of parentRatingKeys (for seasons) blocked from using the autoskip feature|
 |shows|`array`||List of grandparentRatingKeys (for shows) blocked from using the autoskip feature|
