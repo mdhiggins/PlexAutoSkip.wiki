@@ -79,18 +79,14 @@ Leave all options blank to allow all. Setting any of the allowed parameters will
 |Key|Type|Description|
 |---|---|---|
 |users|`array`|List of plex.tv usernames allowed to use the autoskip feature|
-|keys|`array`|List of ratingKeys allowed to use the autoskip feature|
-|parents|`array`|List of parentRatingKeys (for seasons) allowed to use the autoskip feature|
-|grandparents|`array`|List of grandparentRatingKeys (for shows) allowed to use the autoskip feature|
+|keys|`array`|List of `ratingKeys` allowed to use the autoskip feature, you can include `parentRatingKeys` to allow a season or `grandparentRatingKeys` to allow an entire show|
 
 ## blocked `dict`
 [Where to find ratingKeys](https://github.com/mdhiggins/PlexAutoSkip/wiki/ratingKeys)
 |Key|Type|Description|
 |---|---|---|
 |users|`array`|List of plex.tv usernames blocked from using the autoskip feature|
-|keys|`array`|List of ratingKeys blocked from using the autoskip feature|
-|parents|`array`|List of parentRatingKeys (for seasons) blocked from using the autoskip feature|
-|grandparents|`array`|List of grandparentRatingKeys (for shows) blocked from using the autoskip feature|
+|keys|`array`|List of `ratingKeys` blocked from using the autoskip feature, you can include `parentRatingKeys` to block a season or `grandparentRatingKeys` to block an entire show|
 
 ## clients `dict`
 |Key|Value|Description|
