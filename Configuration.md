@@ -36,8 +36,8 @@ Only needs to be set if not using Plex.tv credentials, may still need token depe
 Adjustable offsets to calibrate the autoskip feature
 |Key|Type|Default|Description|
 |---|---|---|---|
-|start|`int`|2000|Offset start time in milliseconds|
-|end|`int`|1000|Offset end time in milliseconds|
+|start|`int`|2000|Offset start time in milliseconds. Auto skip will occur this much time after 'Skip Intro' button appears during playback|
+|end|`int`|1000|Offset end time in milliseconds. Auto skip will jump ahead to the end of the maker plus this much time|
 
 # Configuration Options for custom.json
 Below are the list of options available in custom.json
