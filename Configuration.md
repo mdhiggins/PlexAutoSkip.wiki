@@ -96,3 +96,10 @@ Leave all options blank to allow all. Setting any of the allowed parameters will
 |Key|Value|Description|
 |---|---|---|
 |client name `str`|client address `url`|Key value pairs of your client name and custom address. Example address is `http://192.168.0.10:32500`|
+
+Example
+```
+    "clients": {
+        "SHIELD": "http://10.0.1.51:32500"
+    }
+```
