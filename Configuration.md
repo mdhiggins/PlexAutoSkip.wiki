@@ -48,33 +48,51 @@ Below are the list of options available in custom.json
 ## Sample
 `./setup/custom.json.sample`
 
-## markers
+## markers `dict`
 [Where to find ratingKeys](https://github.com/mdhiggins/PlexAutoSkip/wiki/ratingKeys)
 
-Set you main key as your ratingKey for the content (parentRatingKey or grandparentRatingKey can be used as well), followd by an array containing dicts with the following 2 parameters
+Set you main **key** as your ratingKey for the content (parentRatingKey or grandparentRatingKey can be used as well), followed by an array containing dicts with the following 2 parameters
 
-|Key|Type|Default|Description|
-|---|---|---|---|
-|start|`int`||Start time of skip in milliseconds|
-|end|`int`||End time of skip in milliseconds (where it will seek to)|
+### marker `dict`
+|Key|Type|Description|
+|---|---|---|
+|start|`int`|Start time of skip in milliseconds|
+|end|`int`|End time of skip in milliseconds (where it will seek to)|
 
-## allowed
+Example
+```
+    "markers": {
+        "234": 
+        [
+            {
+                "start": 3000,
+                "end": 20000
+            }
+        ]
+    },
+```
+
+## allowed `dict`
 [Where to find ratingKeys](https://github.com/mdhiggins/PlexAutoSkip/wiki/ratingKeys)
 
 Leave all options blank to allow all. Setting any of the allowed parameters will block all content/users not on the lists
-|Key|Type|Default|Description|
-|---|---|---|---|
-|users|`array`||List of plex.tv usernames allowed to use the autoskip feature|
-|keys|`array`||List of ratingKeys allowed to use the autoskip feature|
-|seasons|`array`||List of parentRatingKeys (for seasons) allowed to use the autoskip feature|
-|shows|`array`||List of grandparentRatingKeys (for shows) allowed to use the autoskip feature|
+|Key|Type|Description|
+|---|---|---|
+|users|`array`|List of plex.tv usernames allowed to use the autoskip feature|
+|keys|`array`|List of ratingKeys allowed to use the autoskip feature|
+|parents|`array`|List of parentRatingKeys (for seasons) allowed to use the autoskip feature|
+|grandparents|`array`|List of grandparentRatingKeys (for shows) allowed to use the autoskip feature|
 
-## blocked
+## blocked `dict`
 [Where to find ratingKeys](https://github.com/mdhiggins/PlexAutoSkip/wiki/ratingKeys)
-|Key|Type|Default|Description|
-|---|---|---|---|
-|users|`array`||List of plex.tv usernames blocked from using the autoskip feature|
-|keys|`array`||List of ratingKeys blocked from using the autoskip feature|
-|seasons|`array`||List of parentRatingKeys (for seasons) blocked from using the autoskip feature|
-|shows|`array`||List of grandparentRatingKeys (for shows) blocked from using the autoskip feature|
+|Key|Type|Description|
+|---|---|---|
+|users|`array`|List of plex.tv usernames blocked from using the autoskip feature|
+|keys|`array`|List of ratingKeys blocked from using the autoskip feature|
+|parents|`array`|List of parentRatingKeys (for seasons) blocked from using the autoskip feature|
+|grandparents|`array`|List of grandparentRatingKeys (for shows) blocked from using the autoskip feature|
 
+## clients `dict`
+|Key|Value|Description|
+|---|---|---|
+|client name `str`|client address `url`|Key value pairs of your client name and custom address. Example address is `http://192.168.0.10:32500`|
