@@ -79,6 +79,7 @@ Leave all options blank to allow all. Setting any of the allowed parameters will
 |Key|Type|Description|
 |---|---|---|
 |users|`array`|List of plex.tv usernames allowed to use the autoskip feature|
+|clients|`array`|List of client names (case sensitive) allowed to use the autoskip feature|
 |keys|`array`|List of `ratingKeys` allowed to use the autoskip feature, you can include `parentRatingKeys` to allow a season or `grandparentRatingKeys` to allow an entire show|
 
 ## blocked `dict`
@@ -86,6 +87,7 @@ Leave all options blank to allow all. Setting any of the allowed parameters will
 |Key|Type|Description|
 |---|---|---|
 |users|`array`|List of plex.tv usernames blocked from using the autoskip feature|
+|clients|`array`|List of client names (case sensitive) blocked from using the autoskip feature|
 |keys|`array`|List of `ratingKeys` blocked from using the autoskip feature, you can include `parentRatingKeys` to block a season or `grandparentRatingKeys` to block an entire show|
 
 ## clients `dict`
