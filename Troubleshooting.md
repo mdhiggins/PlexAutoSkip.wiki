@@ -1,5 +1,7 @@
 # BadRequest Error
-Encountered when the PlexAPI is unable to find an access URL for the client/player. The Plex API is dependent on multicasting/GDM discovery and Plex server and clients need to reside on the same subnet
+Encountered when the PlexAPI is unable to find an access URL for the client/player. By default the script will attempt to route requests through the Plex server using GDM, see https://support.plex.tv/articles/200430283-network
+
+The script will attempt to fallback to direct IP connections in the event GDM fails though not all players support this fallback
 
 Steps to troubleshoot
 1. Ensure `Enable local network discovery (GDM)` is enabled in your `Plex Server > Settings > Network` options
