@@ -37,8 +37,14 @@ Only needs to be set if not using Plex.tv credentials, may still need token depe
 |---|---|---|---|
 |tags|`csv`|intro, commercial, advertisement|Marker/Chapter tags to be skipped, leave default unless you are customizing chapters on your video files|
 |last-chapter|`float`|0.0|Option to skip the last chapter (usually credits) of a media file. `0.0` disables the feature. Valid range `0.0 - 1.0` which is the percentage of playback where the last chapter must fall to be included. `0.9` is a good starting point to ensure last chapter falls at the end of playback|
-|first-episode-series|`bool`|True|Skip intro in the first episode of a **series**, set to False to disable intro skipping `S01E01`|
-|first-episode-season|`bool`|True|Skip intro in the first episode of a **season**, set to False to disable intro skipping `S**E01`|
+|unwatched|`bool`|True|Auto skip on unwatched content|
+|first-episode-series|`custom`|Watched|Auto skip in the first episode of a **series** aka `S01E01` [See custom options below](#valid-custom-values)|
+|first-episode-season|`custom`|Always|Auto skip in the first episode of a **season** aka `S**E01`. [See custom options below](#valid-custom-values)|
+
+#### Valid Custom Values
+- `Never` - Will never auto skip any content for this episode
+- `Watched` - Will only auto skip if the episode has been marked as 'watched/played'
+- `Always` - Will always auto skip regardless of 'watched/played' status
 
 ## Offsets
 Adjustable offsets to calibrate the autoskip feature
