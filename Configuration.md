@@ -42,9 +42,9 @@ Only needs to be set if not using Plex.tv credentials, may still need token depe
 |first-episode-season|`custom`|Always|Auto skip in the first episode of a **season** aka `S**E01`. [See custom options below](#valid-custom-values)|
 
 #### Valid Custom Values
-- `Never` - Will never auto skip any content for this episode
-- `Watched` - Will only auto skip if the episode has been marked as 'watched/played'
-- `Always` - Will always auto skip regardless of 'watched/played' status
+- `Never` - Will never auto skip any content for episode
+- `Watched` - Will only auto skip if episode has been marked as 'watched/played'
+- `Always` - Will always auto skip regardless of episode 'watched/played' status
 
 ## Offsets
 Adjustable offsets to calibrate the autoskip feature
