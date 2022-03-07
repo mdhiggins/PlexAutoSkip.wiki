@@ -89,7 +89,7 @@ Example
 ## offsets `dict`
 [Where to find ratingKeys](https://github.com/mdhiggins/PlexAutoSkip/wiki/ratingKeys)
 
-Set you main **key** as your ratingKey for the content (parentRatingKey or grandparentRatingKey can be used as well), followed by an array containing dicts with the following 2 parameters. The more specific key will take priority (individual custom parameters for episode will override custom parameters for a whole show, for example)
+Set you main **key** as your ratingKey for the content (parentRatingKey or grandparentRatingKey can be used as well), followed by a dict with the following 2 parameters. The more specific key will take priority (individual custom parameters for episode will override custom parameters for a whole show, for example)
 
 ### offset `dict`
 |Key|Type|Description|
@@ -100,13 +100,10 @@ Set you main **key** as your ratingKey for the content (parentRatingKey or grand
 Example
 ```
     "offsets": {
-        "234": 
-        [
-            {
-                "start": 3000,
-                "end": 20000
-            }
-        ]
+        "234": {
+            "start": 3000,
+            "end": 20000
+        }
     },
 ```
 
