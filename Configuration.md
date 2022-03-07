@@ -86,6 +86,30 @@ Example
     },
 ```
 
+## offsets `dict`
+[Where to find ratingKeys](https://github.com/mdhiggins/PlexAutoSkip/wiki/ratingKeys)
+
+Set you main **key** as your ratingKey for the content (parentRatingKey or grandparentRatingKey can be used as well), followed by an array containing dicts with the following 2 parameters. The more specific key will take priority (individual custom parameters for episode will override custom parameters for a whole show, for example)
+
+### offset `dict`
+|Key|Type|Description|
+|---|---|---|
+|start|`int`|Custom offset start time in milliseconds. Auto skip will occur this much time after 'Skip Intro' button appears during playback|
+|end|`int`|Custom offset end time in milliseconds. Auto skip will jump ahead to the end of the maker plus this much time|
+
+Example
+```
+    "offsets": {
+        "234": 
+        [
+            {
+                "start": 3000,
+                "end": 20000
+            }
+        ]
+    },
+```
+
 ## allowed `dict`
 [Where to find ratingKeys](https://github.com/mdhiggins/PlexAutoSkip/wiki/ratingKeys)
 
