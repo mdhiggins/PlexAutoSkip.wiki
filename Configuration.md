@@ -55,7 +55,9 @@ Adjustable offsets to calibrate the autoskip feature
 |end|`int`|1000|Offset end time in milliseconds. Auto skip will jump ahead to the end of the maker plus this much time|
 
 # Configuration Options for custom.json
-Below are the list of options available in custom.json
+Below are the list of options available in custom.json. A general use case sample can be seen here
+
+https://github.com/mdhiggins/PlexAutoSkip/wiki/Sample-custom.json
 
 ## Location
 `./config/custom.json`
