@@ -64,9 +64,9 @@ Below are the list of options available in custom.json
 `./setup/custom.json.sample`
 
 ## markers `dict`
-[Where to find ratingKeys](https://github.com/mdhiggins/PlexAutoSkip/wiki/ratingKeys)
+[Where to find content identifiers](https://github.com/mdhiggins/PlexAutoSkip/wiki/Identifiers)
 
-Set you main **key** as your ratingKey for the content (parentRatingKey or grandparentRatingKey can be used as well), followed by an array containing dicts with the following 2 parameters
+Set you main **key** as your *content identifier* for the content (GUID, ratingKey, parentRatingKey, or grandparentRatingKey can be used), followed by an array containing dicts with the following 2 parameters
 
 ### marker `dict`
 |Key|Type|Description|
@@ -88,9 +88,9 @@ Example
 ```
 
 ## offsets `dict`
-[Where to find ratingKeys](https://github.com/mdhiggins/PlexAutoSkip/wiki/ratingKeys)
+[Where to find content identifiers](https://github.com/mdhiggins/PlexAutoSkip/wiki/Identifiers)
 
-Set you main **key** as your ratingKey for the content (parentRatingKey or grandparentRatingKey can be used as well), followed by a dict with the following 2 parameters. The more specific key will take priority (individual custom parameters for episode will override custom parameters for a whole show, for example)
+Set you main **key** as a *content identifier* for the content (GUID, ratingKey, parentRatingKey, or grandparentRatingKey can be used as well), followed by a dict with the following 2 parameters. The more specific key will take priority (individual custom parameters for episode will override custom parameters for a whole show, for example)
 
 ### offset `dict`
 |Key|Type|Description|
@@ -109,22 +109,22 @@ Example
 ```
 
 ## allowed `dict`
-[Where to find ratingKeys](https://github.com/mdhiggins/PlexAutoSkip/wiki/ratingKeys)
+[Where to find content identifiers](https://github.com/mdhiggins/PlexAutoSkip/wiki/Identifiers)
 
 Leave all options blank to allow all. Setting any of the allowed parameters will block all content/users not on the lists
 |Key|Type|Description|
 |---|---|---|
 |users|`array`|List of plex.tv usernames allowed to use the autoskip feature|
 |clients|`array`|List of client names (case sensitive) allowed to use the autoskip feature|
-|keys|`array`|List of `ratingKeys` allowed to use the autoskip feature, you can include `parentRatingKeys` to allow a season or `grandparentRatingKeys` to allow an entire show|
+|keys|`array`|List of *content identifiers* allowed to use the autoskip feature, you can include `GUID`, `ratingKey`, `parentRatingKeys` to allow a season, or `grandparentRatingKeys` to allow an entire show|
 
 ## blocked `dict`
-[Where to find ratingKeys](https://github.com/mdhiggins/PlexAutoSkip/wiki/ratingKeys)
+[Where to find content identifiers](https://github.com/mdhiggins/PlexAutoSkip/wiki/Identifiers)
 |Key|Type|Description|
 |---|---|---|
 |users|`array`|List of plex.tv usernames blocked from using the autoskip feature|
 |clients|`array`|List of client names (case sensitive) blocked from using the autoskip feature|
-|keys|`array`|List of `ratingKeys` blocked from using the autoskip feature, you can include `parentRatingKeys` to block a season or `grandparentRatingKeys` to block an entire show|
+|keys|`array`|List of *content identifiers* blocked from using the autoskip feature, you can include `GUID`, `ratingKey`, `parentRatingKeys` to allow a season, or `grandparentRatingKeys` to allow an entire show|
 
 ## clients `dict`
 |Key|Value|Description|
