@@ -74,17 +74,29 @@ Set you main **key** as your *content identifier* for the content (GUID, ratingK
 |start|`int`|Start time of skip in milliseconds|
 |end|`int`|End time of skip in milliseconds (where it will seek to)|
 
-Example
-```
+ratingKey Example
+```json
     "markers": {
-        "234": 
-        [
+        "234": [
             {
                 "start": 3000,
                 "end": 20000
             }
-        ]
-    },
+        ],
+        "12345": []
+    }
+```
+GUID Example
+```json
+    "markers": {
+        "tmdb://32726": [
+            {
+                "start": 3000,
+                "end": 20000
+            }
+        ],
+        "tmdb://32726.4.21": []
+    }
 ```
 
 ## offsets `dict`
@@ -98,14 +110,23 @@ Set you main **key** as a *content identifier* for the content (GUID, ratingKey,
 |start|`int`|Custom offset start time in milliseconds. Auto skip will occur this much time after 'Skip Intro' button appears during playback|
 |end|`int`|Custom offset end time in milliseconds. Auto skip will jump ahead to the end of the maker plus this much time|
 
-Example
-```
+ratingKey Example
+```json
     "offsets": {
         "234": {
             "start": 3000,
             "end": 20000
         }
-    },
+    }
+```
+GUID Example
+```json
+    "offsets": {
+        "tmdb://32726": {
+            "start": 3000,
+            "end": 20000
+        }
+    }
 ```
 
 ## allowed `dict`
