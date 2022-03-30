@@ -40,6 +40,7 @@ Only needs to be set if not using Plex.tv credentials, may still need token depe
 |unwatched|`bool`|True|Auto skip on unwatched content|
 |first-episode-series|`custom`|Watched|Auto skip in the first episode of a **series** aka `S01E01` [See custom options below](#valid-custom-values)|
 |first-episode-season|`custom`|Always|Auto skip in the first episode of a **season** aka `S**E01`. [See custom options below](#valid-custom-values)|
+|cascade|`bool`|True|Include all custom markers in a cascading fashion. If disabled, only the best match will be included. This allows you to set a marker at the show/season level and then override that setting (instead of creating multiple markers)|
 
 #### Valid Custom Values
 - `Never` - Will never auto skip any content for episode
