@@ -55,7 +55,9 @@ Adjustable offsets to calibrate the autoskip feature
 |end|`int`|1000|Offset end time in milliseconds. Auto skip will jump ahead to the end of the maker plus this much time|
 
 # Configuration Options for custom.json
-Below are the list of options available in custom.json. A general use case sample can be seen here
+Below are the list of options available in custom.json. A general use case sample can be seen here. You can include multiple custom.json files if you wish to keep your custom definitions organized, following the naming convention custom*.json
+
+If you wish to convert your custom.json files to ratingKey vs GUID formats you can run `main.py -g` to convert to GUID and `main.py -rk` to convert to ratingKey
 
 https://github.com/mdhiggins/PlexAutoSkip/wiki/Sample-custom.json
 
