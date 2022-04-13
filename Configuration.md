@@ -40,7 +40,6 @@ Only needs to be set if not using Plex.tv credentials, may still need token depe
 |unwatched|`bool`|True|Auto skip on unwatched content|
 |first-episode-series|`custom`|Watched|Auto skip in the first episode of a **series** aka `S01E01` [See custom options below](#valid-custom-values)|
 |first-episode-season|`custom`|Always|Auto skip in the first episode of a **season** aka `S**E01`. [See custom options below](#valid-custom-values)|
-|cascade|`bool`|True|Include all custom markers in a cascading fashion. If disabled, only the best match will be included. This allows you to set a marker at the show/season level and then override that setting (instead of creating multiple markers)|
 
 #### Valid Custom Values
 - `Never` - Will never auto skip any content for episode
@@ -77,6 +76,7 @@ Set you main **key** as your *content identifier* for the content (GUID, ratingK
 |---|---|---|
 |start|`int`|Start time of skip in milliseconds|
 |end|`int`|End time of skip in milliseconds (where it will seek to)|
+|cascade|`bool`|Optional boolean to declare if this marker should cascade onward if a better/more precise match is found. For example, you can define a marker for an entire show but choose to have it be overwritten if a marker for an individual episode is found|
 
 ratingKey Example
 ```json
@@ -84,7 +84,8 @@ ratingKey Example
         "234": [
             {
                 "start": 3000,
-                "end": 20000
+                "end": 20000,
+                "cascade": false
             }
         ],
         "12345": []
@@ -96,7 +97,8 @@ GUID Example
         "tmdb://32726": [
             {
                 "start": 3000,
-                "end": 20000
+                "end": 20000,
+                "cascade": false
             }
         ],
         "tmdb://32726.4.21": []
