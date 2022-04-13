@@ -152,6 +152,7 @@ Leave all options blank to allow all. Setting any of the allowed parameters will
 |keys|`array`|List of *content identifiers* blocked from using the autoskip feature, you can include `GUID`, `ratingKey`, `parentRatingKeys` to allow a season, or `grandparentRatingKeys` to allow an entire show|
 
 ## clients `dict`
+In general you should not need to override the client IP address/port unless you are experiencing errors with GDM discovery based seeking and the fallback methods also fail (the script will attempt to fall back to IP based seeking dynamically when GDM fails); edge case scenarios where this is incorrectly detected or ports have been remapped for some reason
 |Key|Value|Description|
 |---|---|---|
 |client name `str`|client address `url`|Key value pairs of your client name and custom address. Example address is `http://192.168.0.10:32500`|
