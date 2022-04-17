@@ -40,6 +40,7 @@ Only needs to be set if not using Plex.tv credentials, may still need token depe
 |unwatched|`bool`|True|Auto skip on unwatched content|
 |first-episode-series|`custom`|Watched|Auto skip in the first episode of a **series** aka `S01E01` [See custom options below](#valid-custom-values)|
 |first-episode-season|`custom`|Always|Auto skip in the first episode of a **season** aka `S**E01`. [See custom options below](#valid-custom-values)|
+|next|`bool`|False|If media has reached its end or if the skip target is the end of the media, skip to the next item to avoid the "Up Next" interface|
 
 #### Valid Custom Values
 - `Never` - Will never auto skip any content for episode
