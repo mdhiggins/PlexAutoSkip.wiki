@@ -83,8 +83,13 @@ ratingKey Example
     "markers": {
         "234": [
             {
-                "start": 3000,
-                "end": 20000,
+                "start": 20000,
+                "end": 40000,
+                "cascade": false
+            },
+            {
+                "start": -20000,
+                "end": 0,
                 "cascade": false
             }
         ],
@@ -96,8 +101,13 @@ GUID Example
     "markers": {
         "tmdb://32726": [
             {
-                "start": 3000,
-                "end": 20000,
+                "start": 20000,
+                "end": 40000,
+                "cascade": false
+            },
+            {
+                "start": -20000,
+                "end": 0,
                 "cascade": false
             }
         ],
