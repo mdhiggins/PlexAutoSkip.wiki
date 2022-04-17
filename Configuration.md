@@ -74,8 +74,8 @@ Set you main **key** as your *content identifier* for the content (GUID, ratingK
 ### marker `dict`
 |Key|Type|Description|
 |---|---|---|
-|start|`int`|Start time of skip in milliseconds|
-|end|`int`|End time of skip in milliseconds (where it will seek to)|
+|start|`int`|Start time of skip in milliseconds. Can be set to a negative value to skip relative to the end of the media|
+|end|`int`|End time of skip in milliseconds (where it will seek to). Can be negative to skip relative to the end of the media or 0 to skip to the end|
 |cascade|`bool`|Optional boolean to declare if this marker should cascade onward if a better/more precise match is found. For example, you can define a marker for an entire show but choose to have it be overwritten if a marker for an individual episode is found|
 
 ratingKey Example
