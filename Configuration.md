@@ -53,6 +53,7 @@ Adjustable offsets to calibrate the autoskip feature
 |---|---|---|---|
 |start|`int`|2000|Offset start time in milliseconds. Auto skip will occur this much time after 'Skip Intro' button appears during playback|
 |end|`int`|1000|Offset end time in milliseconds. Auto skip will jump ahead to the end of the maker plus this much time|
+|duration|`int`|0|Offset duration time in milliseconds for how soon before reaching the full duration of the media to fire the `skip-next` feature if enabled. Certain players will fail to respond to API commands if the "Playing Next" interface has already been displayed, so use this to setting to trigger the `skipNext` API call before the very end of the episode [#12](https://github.com/mdhiggins/PlexAutoSkip/issues/12)|
 
 # Configuration Options for custom.json
 Below are the list of options available in custom.json. A general use case sample can be seen here. You can include multiple custom.json files if you wish to keep your custom definitions organized, any files in the config folder ending in *.json will be scanned.
