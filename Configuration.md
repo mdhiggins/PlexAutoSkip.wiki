@@ -71,7 +71,7 @@ https://github.com/mdhiggins/PlexAutoSkip/wiki/Sample-custom.json
 ## markers `dict`
 [Where to find content identifiers](https://github.com/mdhiggins/PlexAutoSkip/wiki/Identifiers)
 
-Set you main **key** as your *content identifier* for the content (GUID, ratingKey, parentRatingKey, or grandparentRatingKey can be used), followed by an array containing dicts with the following 2 parameters
+Set your main **key** as your *content identifier* for the content (GUID, ratingKey, parentRatingKey, or grandparentRatingKey can be used), followed by an array containing dicts with the following 2 parameters
 
 ### marker `dict`
 |Key|Type|Description|
@@ -120,7 +120,7 @@ GUID Example
 ## offsets `dict`
 [Where to find content identifiers](https://github.com/mdhiggins/PlexAutoSkip/wiki/Identifiers)
 
-Set you main **key** as a *content identifier* for the content (GUID, ratingKey, parentRatingKey, or grandparentRatingKey can be used as well), followed by a dict with the following 2 parameters. The more specific key will take priority (individual custom parameters for episode will override custom parameters for a whole show, for example)
+Set your main **key** as a *content identifier* for the content (GUID, ratingKey, parentRatingKey, or grandparentRatingKey can be used as well), followed by a dict with the following 2 parameters. The more specific key will take priority (individual custom parameters for episode will override custom parameters for a whole show, for example)
 
 ### offset `dict`
 |Key|Type|Description|
@@ -144,6 +144,24 @@ GUID Example
             "start": 3000,
             "end": 20000
         }
+    }
+```
+
+## tags `dict`
+[Where to find content identifiers](https://github.com/mdhiggins/PlexAutoSkip/wiki/Identifiers)
+
+Set your main **key** as a *content identifier* for the content (GUID, ratingKey, parentRatingKey, or grandparentRatingKey can be used as well), followed by an array of tags for markers/chapters to skip. Will override the `tags` specified in config.ini for this specified media
+
+ratingKey Example
+```json
+    "tags": {
+        "234": ["intro", "outro"]
+    }
+```
+GUID Example
+```json
+    "tags": {
+        "tmdb://32726": ["intro", "outro"]
     }
 ```
 
