@@ -35,6 +35,7 @@ Only needs to be set if not using Plex.tv credentials, may still need token depe
 ## Skip
 |Key|Type|Default|Description|
 |---|---|---|---|
+|mode|`str`|skip|Mode options include `skip` and `volume`. Skip will seek to the end of the marker range, volume will adjust the volume for the duration of the marker range on players that support volume adjustment (support is fairly limited via the Plex setVolume api command)|
 |tags|`csv`|intro, commercial, advertisement|Marker/Chapter tags to be skipped, leave default unless you are customizing chapters on your video files|
 |last-chapter|`float`|0.0|Option to skip the last chapter (usually credits) of a media file. `0.0` disables the feature. Valid range `0.0 - 1.0` which is the percentage of playback where the last chapter must fall to be included. `0.9` is a good starting point to ensure last chapter falls at the end of playback|
 |unwatched|`bool`|True|Auto skip on unwatched content|
@@ -54,6 +55,13 @@ Adjustable offsets to calibrate the autoskip feature
 |start|`int`|2000|Offset start time in milliseconds. Auto skip will occur this much time after 'Skip Intro' button appears during playback|
 |end|`int`|1000|Offset end time in milliseconds. Auto skip will jump ahead to the end of the maker plus this much time|
 |duration|`int`|0|Offset duration time in milliseconds for how soon before reaching the full duration of the media to fire the `skip-next` feature if enabled. Certain players will fail to respond to API commands if the "Playing Next" interface has already been displayed, so use this to setting to trigger the `skipNext` API call before the very end of the episode [#12](https://github.com/mdhiggins/PlexAutoSkip/issues/12)|
+
+## Volume
+For use the with `volume` mode setting
+|Key|Type|Default|Description|
+|---|---|---|---|
+|low|`int`|0|Low volume range 0-100|
+|high|`int`|100|High volume range 0-100|
 
 # Configuration Options for custom.json
 Below are the list of options available in custom.json. A general use case sample can be seen here. You can include multiple custom.json files if you wish to keep your custom definitions organized, any files in the config folder ending in *.json will be scanned.
@@ -79,6 +87,7 @@ Set your main **key** as your *content identifier* for the content (GUID, rating
 |start|`int`|Start time of skip in milliseconds. Can be set to a negative value to skip relative to the end of the media|
 |end|`int`|End time of skip in milliseconds (where it will seek to). Can be negative to skip relative to the end of the media or 0 to skip to the end|
 |cascade|`bool`|Optional boolean to declare if this marker should cascade onward if a better/more precise match is found. For example, you can define a marker for an entire show but choose to have it be overwritten if a marker for an individual episode is found|
+|mode|`str`|Optional value to specify a mode, either `skip` or `volume` for a custom marker, otherwise will default to the global setting|
 
 ratingKey Example
 ```json
@@ -87,12 +96,14 @@ ratingKey Example
             {
                 "start": 20000,
                 "end": 40000,
-                "cascade": false
+                "cascade": false,
+                "mode": "volume"
             },
             {
                 "start": -20000,
                 "end": 0,
-                "cascade": false
+                "cascade": false,
+                "mode": "skip"
             }
         ],
         "12345": []
@@ -105,12 +116,14 @@ GUID Example
             {
                 "start": 20000,
                 "end": 40000,
-                "cascade": false
+                "cascade": false,
+                "mode": "volume"
             },
             {
                 "start": -20000,
                 "end": 0,
-                "cascade": false
+                "cascade": false,
+                "mode": "skip"
             }
         ],
         "tmdb://32726.4.21": []
@@ -193,5 +206,20 @@ Example
 ```
     "clients": {
         "SHIELD": "http://10.0.1.51:32500"
+    }
+```
+
+## mode `dict`
+Set custom modes for different content, either `skip` or `volume`
+|Key|Value|Description|
+|---|---|---|
+|ratingKey/GUID/name `str`|mode `str`|Key value pairs and desired mode. Key can be a ratingKey (or parent/grandparent), GUID, or client name to override the global mode setting to either `skip` or `volume`|
+
+Example
+```
+    "mode": {
+        "tmdb://32726": "skip",
+        "234": "volume",
+        "SHIELD": "volume"
     }
 ```
