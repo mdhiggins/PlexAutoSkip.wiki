@@ -189,6 +189,7 @@ Leave all options blank to allow all. Setting any of the allowed parameters will
 |users|`array`|List of plex.tv usernames allowed to use the autoskip feature|
 |clients|`array`|List of client names (case sensitive) allowed to use the autoskip feature|
 |keys|`array`|List of *content identifiers* allowed to use the autoskip feature, you can include `GUID`, `ratingKey`, `parentRatingKeys` to allow a season, or `grandparentRatingKeys` to allow an entire show|
+|skip-next|`array`|List of client names (case sensitive) allowed to use the skip-next feature|
 
 ## blocked `dict`
 [Where to find content identifiers](https://github.com/mdhiggins/PlexAutoSkip/wiki/Identifiers)
@@ -197,6 +198,7 @@ Leave all options blank to allow all. Setting any of the allowed parameters will
 |users|`array`|List of plex.tv usernames blocked from using the autoskip feature|
 |clients|`array`|List of client names (case sensitive) blocked from using the autoskip feature|
 |keys|`array`|List of *content identifiers* blocked from using the autoskip feature, you can include `GUID`, `ratingKey`, `parentRatingKeys` to blcok a season, or `grandparentRatingKeys` to block an entire show|
+|skip-next|`array`|List of client names (case sensitive) blocked from using the skip-next feature|
 
 ## clients `dict`
 In general you should not need to override the client IP address/port unless you are experiencing errors with GDM discovery based seeking and the fallback methods also fail (the script will attempt to fall back to IP based seeking dynamically when GDM fails); this is for edge case scenarios where this is incorrectly detected or ports have been remapped for some reason
