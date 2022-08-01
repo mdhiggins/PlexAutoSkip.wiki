@@ -56,7 +56,8 @@ Adjustable offsets to calibrate the autoskip feature
 |---|---|---|---|
 |start|`int`|2000|Offset start time in milliseconds. Auto skip will occur this much time after 'Skip Intro' button appears during playback|
 |end|`int`|1000|Offset end time in milliseconds. Auto skip will jump ahead to the end of the maker plus this much time|
-|duration|`int`|0|Offset duration time in milliseconds for how soon before reaching the full duration of the media to fire the `skip-next` feature if enabled. Certain players will fail to respond to API commands if the "Playing Next" interface has already been displayed, so use this to setting to trigger the `skipNext` API call before the very end of the episode [#12](https://github.com/mdhiggins/PlexAutoSkip/issues/12)|
+|command|`int`|500|Duration in ms to sleep between sending commands during the skip next feature. Some delay is needed to allow UI to catch up on most clients|
+|duration|`int`|0|_Deprecated_|
 
 ## Volume
 For use the with `volume` mode setting
@@ -142,6 +143,7 @@ Set your main **key** as a *content identifier* for the content (GUID, ratingKey
 |---|---|---|
 |start|`int`|Custom offset start time in milliseconds. Auto skip will occur this much time after 'Skip Intro' button appears during playback|
 |end|`int`|Custom offset end time in milliseconds. Auto skip will jump ahead to the end of the maker plus this much time|
+|command|`int`|Custom command delay between sending commands during the skip next function. 500ms default, can adjust on a per player basis. Use player name or machineIdentifier as key|
 
 ratingKey Example
 ```json
