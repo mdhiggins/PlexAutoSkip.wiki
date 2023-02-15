@@ -57,6 +57,7 @@ Adjustable offsets to calibrate the autoskip feature
 |start|`int`|2000|Offset start time in milliseconds. Auto skip will occur this much time after 'Skip Intro' button appears during playback|
 |end|`int`|1000|Offset end time in milliseconds. Auto skip will jump ahead to the end of the maker plus this much time|
 |command|`int`|500|Duration in ms to sleep between sending commands during the skip next feature. Some delay is needed to allow UI to catch up on most clients|
+|tags|`csv`|intro|Marker tags to apply offsets, only applied to markers so do not use the prefixes here. Plex does not seem to require offsets to credits in the same way it does intros|
 |duration|`int`|0|_Deprecated_|
 
 ## Volume
