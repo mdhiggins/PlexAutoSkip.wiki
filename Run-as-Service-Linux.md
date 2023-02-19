@@ -30,3 +30,5 @@ WantedBy=default.target
 5. Enable for boot up: `sudo systemctl enable PlexAutoSkip.service`
 6. Start the service: `sudo systemctl start PlexAutoSkip.service`
 7. To debug / look under the hood: `sudo journalctl -f -u PlexAutoSkip.service`
+
+Thanks to [DevMan01](https://github.com/DevMan01) for the writeup
