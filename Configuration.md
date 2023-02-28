@@ -66,6 +66,7 @@ When you start binging content, allow certain tags to avoid auto skipping for th
 |ignore-skip-for|`int`|0|Number of episodes to ignore the skip tags at the start of binge, 0 disables this feature|
 |safe-tags|`csv`||List of tags that will still be skipped even at the start of a binge|
 |same-show-only|`bool`|False|Only apply a binge if the episodes are from the same show|
+|skip-next-max|`int`|0|Using the binge monitor, set a maximum number of skip nexts to be triggered if this feature is enabled, 0 to skip until content runs out|
 
 ## Volume
 For use the with `volume` mode setting
