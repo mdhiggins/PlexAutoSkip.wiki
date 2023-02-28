@@ -58,7 +58,14 @@ Adjustable offsets to calibrate the autoskip feature
 |end|`int`|1000|Offset end time in milliseconds. Auto skip will jump ahead to the end of the maker plus this much time|
 |command|`int`|500|Duration in ms to sleep between sending commands during the skip next feature. Some delay is needed to allow UI to catch up on most clients|
 |tags|`csv`|intro|Marker tags to apply offsets, only applied to markers so do not use the prefixes here. Plex does not seem to require offsets to credits in the same way it does intros|
-|duration|`int`|0|_Deprecated_|
+
+## Binge
+When you start binging content, allow certain tags to avoid auto skipping for the first few episodes and then resume auto skipping. A binge session is limited to a specific user and player combination, and optionally to a specific show. Does not apply non 'episode' content.
+|Key|Type|Default|Description|
+|---|---|---|---|
+|ignore-skip-for|`int`|0|Number of episodes to ignore the skip tags at the start of binge, 0 disables this feature|
+|safe-tags|`csv`||List of tags that will still be skipped even at the start of a binge|
+|same-show-only|`bool`|False|Only apply a binge if the episodes are from the same show|
 
 ## Volume
 For use the with `volume` mode setting
