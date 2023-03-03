@@ -1,4 +1,7 @@
 # BadRequest Error
+
+This also applies to **404 Not Found Error**
+
 Encountered when the PlexAPI is unable to find an access URL for the client/player. By default the script will attempt to route requests through the Plex server using GDM, see https://support.plex.tv/articles/200430283-network
 
 The script will attempt to fallback to direct IP connections in the event GDM fails though not all players support this fallback
@@ -13,6 +16,8 @@ Steps to troubleshoot
 7. Review [SSL Issues](#ssl-issues) section
 
 _References: [python-plexapi#644](https://github.com/pkkid/python-plexapi/issues/644), [#3](https://github.com/mdhiggins/PlexAutoSkip/issues/3)_
+
+You should also check and make sure you client shows up on the client list and try all steps listed here https://support.plex.tv/articles/201812803-plex-companion-remote-control-issues/
 
 # Forbidden Error
 Encountered when a player rejects an access request as unauthorized
