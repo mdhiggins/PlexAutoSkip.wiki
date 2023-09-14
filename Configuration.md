@@ -42,8 +42,11 @@ Only needs to be set if not using Plex.tv credentials, may still need token depe
 |last-chapter|`float`|0.0|Option to skip the last chapter (usually credits) of a media file. `0.0` disables the feature. Valid range `0.0 - 1.0` which is the percentage of playback where the last chapter must fall to be included. `0.9` is a good starting point to ensure last chapter falls at the end of playback|
 |unwatched|`bool`|True|Auto skip on unwatched content|
 |first-episode-series|`custom`|Watched|Auto skip in the first episode of a **series** aka `S01E01` [See custom options below](#valid-custom-values)|
-|first-episode-season|`custom`|Always|Auto skip in the first episode of a **season** aka `S**E01`. [See custom options below](#valid-custom-values)|
+|first-episode-season|`custom`|Always|Auto skip in the first episode of a **season** aka `S**E01` [See custom options below](#valid-custom-values)|
 |first-safe-tags|`csv`||Tags that will not be impacted (will be skipped) by the first-episode-series and first-episode-season options. For example, you can still skip credits in these scenarios while allowing the intro play by adding "credits" to this option|
+|last-episode-series|`custom`|Watched|Auto skip in the last episode of a **series** [See custom options below](#valid-custom-values)|
+|last-episode-season|`custom`|Always|Auto skip in the last episode of a **season** [See custom options below](#valid-custom-values)|
+|last-safe-tags|`csv`||Tags that will not be impacted (will be skipped) by the last-episode-series and last-episode-season options. For example, you can still skip credits in these scenarios while allowing the intro play by adding "credits" to this option|
 |next|`bool`|False|If media has reached its end or if the skip target is the end of the media, skip to the next item to avoid the "Up Next" interface|
 
 #### Valid Custom Values
